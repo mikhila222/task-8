@@ -1,0 +1,5 @@
+Sales Dashboard Insights:
+1. West region generated the highest overall sales, followed by East and South.
+2. Technology category contributed the largest share of total sales, dominating the revenue share.
+3. Sales show an upward trend towards the later months, suggesting strong Q4 seasonality.
+4. Furniture lags behind in both revenue share and profitability compared to Technology.
